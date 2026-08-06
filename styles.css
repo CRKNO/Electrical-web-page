@@ -3,6 +3,9 @@
     padding:0;
     margin:0;
 }
+li{
+    list-style: none;
+}
 html {
   scroll-behavior: smooth;
 }
@@ -13,11 +16,16 @@ body{
 }
 header{
     width: 100%;
-    padding: 1rem;
+    padding-block-start: 1rem;
+    padding-inline: 1rem;
+    margin-bottom: 1rem;
+    
+    position:fixed;
+    background-color: white;
 }
 nav{
     display: grid;
-    grid-template-columns: 1fr 80%;
+    grid-template-columns: 1fr minmax(30%, 65rem) 1fr;
     justify-content: center;
 }
 nav ul{
@@ -30,7 +38,6 @@ nav ul{
 
 }
 nav ul li{
-    list-style-type: none;
     padding: 1rem;
 }
 nav ul li:hover{
@@ -38,6 +45,7 @@ nav ul li:hover{
 
 }
 main{
+    margin-top: 3rem;
     max-width: 65rem;
     margin-inline: 2rem;
 }
@@ -58,18 +66,13 @@ section{
     max-width: 30rem;
     align-self:flex-start;
 }
-#home #encabezado h1{
-    
-}
-#home #encabezado p{
-
-}
 
 #home #propuestaValor{
     display: grid;
     grid-template-columns: 1fr 1fr;
     margin-block: 2rem;
     max-width: 40rem;
+    gap:1rem;
 }
 
 #services{
@@ -82,7 +85,7 @@ section{
     justify-self: center;
 }
 
-#services .service{
+#services .serviceCard{
     display: flex;
     flex-direction: column;
     gap:0.7rem;
@@ -156,4 +159,58 @@ footer{
     grid-template-columns: repeat(4,1fr);
     max-width: 80rem;
     gap:3rem;
+}
+footer > div{
+    display: flex;
+    flex-direction: column;
+}
+footer #footerSummary > *{
+    padding: 1rem;
+}
+footer #footerNav ul li a{
+    display: inline-block;
+    padding: 0.3rem;
+}
+footer #footerServices ul li{
+    padding: 0.3rem;
+}
+/* MOBILE */
+
+@media (max-width: 768px){
+    #services{
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(auto-fill, minmax(2rem, 1fr));
+        justify-self: center;
+    }
+    #services h2{
+        grid-column: 1;
+    }
+    #services .serviceCard{
+        padding:1.5rem;
+    }
+    #aboutUs #values{
+        align-items: center;
+    }
+    #aboutUs #values ul{
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5,1fr);
+        max-width: 90%;
+    }
+    #aboutUs #values ul li{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0.5rem;
+        gap:0.5rem;
+    }
+    #contact #contactTerms{
+        display: flex;
+        flex-direction: column;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        max-width: 90%;
+        padding-inline-start: 1rem;
+    }
 }
