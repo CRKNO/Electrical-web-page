@@ -32,7 +32,7 @@ header{
 }
 nav{
     display: grid;
-    grid-template-columns: 1fr minmax(30%, 65rem) ;
+    grid-template-columns: 1fr minmax(30%, 100%) ;
     justify-content: center;
 }
 nav #navImg{
@@ -89,6 +89,7 @@ section{
     background-size: cover;
 }
 #homeContainer{
+    padding-block-start: 4rem;
     display: flex;
     flex-direction: column;
     margin-block: 3rem;
