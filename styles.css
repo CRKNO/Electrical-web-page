@@ -155,5 +155,5 @@ footer{
     display: grid;
     grid-template-columns: repeat(4,1fr);
     max-width: 80rem;
-    gap:1rem;
+    gap:3rem;
 }
