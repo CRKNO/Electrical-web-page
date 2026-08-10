@@ -411,7 +411,7 @@ footer > #footerContainer #footerContact a:hover, footer #footerNav ul li a:hove
         display: flex;
         flex-direction: column;
     }
-    footer{
+    footer > #footerContainer{
         display: flex;
         flex-direction: column;
         max-width: 90%;
