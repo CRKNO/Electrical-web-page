@@ -370,9 +370,9 @@ footer > #footerContainer #footerContact a:hover, footer #footerNav ul li a:hove
     .sectionContainer{
         padding:1rem;
     }
-    #propuestaValor{
+    #propuestaValor .sectionContainer{
         grid-template-columns: 1fr 1fr;
-        gap: 1.5rem;
+        gap: 2rem;
     }
     #services > .sectionContainer{
         grid-template-columns: 1fr;
