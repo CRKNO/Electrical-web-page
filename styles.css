@@ -312,7 +312,8 @@ section{
 footer{
     display: flex;
     justify-content: center;
-    background-color: var(--principal-color);
+    /* background-color: var(--principal-color); */
+    background-color: #5f00d9; /* Provisional */
     color: var(--footer-text-color);
     width: 100%;
     padding-block: 1.5rem;
