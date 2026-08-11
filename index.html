@@ -9,12 +9,13 @@
     <link rel="stylesheet" href="styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
     <title>Cano Soluciones Eléctricas</title>
 </head>
 <body>
 
     <header>
-        <nav>
+        <nav id="horizontalNav" >
             <a href="#home">
                 <img id="navImg" src="https://res.cloudinary.com/kks63zu3/image/upload/f_auto,q_auto/Logo_horizontal" alt="Cano Soluciones Eléctricas logo">
             </a>
@@ -23,10 +24,24 @@
                 <li><a href="#contact">Contacto</a></li>
                 <li><a href="#aboutUs">Nosotros</a></li>
             </ul>
-            <i id="menuIcon" class="fa-solid fa-bars fa-2xl" style="color: rgb(32, 0, 73);"></i>
-        </nav>
+            <div id="menuBtnContainer">
+                <button id="menuBtn" class="menuBtn" ><i class="fa-solid fa-bars fa-2xl" style="color: rgb(32, 0, 73);"></i></button>
+                <!-- <button id="closeMenuBtn" class="disabled" ><i class="fa-solid fa-xmark fa-2xl" style="color: rgb(32, 0, 73);"></i></button> -->
+            </div>
+        </nav>                              
     </header>
+
     <main>
+        <nav id="sideNavMenu" class="sidebar-menu">
+            <button id="closeMenuBtn" class="menuBtn" ><i class="fa-solid fa-xmark fa-2xl" style="color: rgb(206, 198, 218);"></i></button>
+            <ul>
+                <li><a href="#home"><img id="navImg" src="https://res.cloudinary.com/kks63zu3/image/upload/v1786385425/Logo_horizontal_blanco.png" alt="Cano Soluciones Eléctricas logo"></a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#contact">Contacto</a></li>
+                <li><a href="#aboutUs">Nosotros</a></li>
+            </ul>
+            <a class="btn" href="https://wa.me/59895270506" target="_blank">Consultar por WhatsApp</a>
+        </nav>
         <section id="home">
             <div class="sectionContainer">
 
