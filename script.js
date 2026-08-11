@@ -1,17 +1,22 @@
 const menuBtn = document.getElementById("menuBtn");
 const closeMenuBtn = document.getElementById('closeMenuBtn');
 const sideNavMenu = document.getElementById("sideNavMenu");
+const sidebarUl = document.getElementById( 'sidebarUl');
+
 
 
 /* menuBtn.addEventListener('click', (e)=> {
     e.currentTarget.classList.toggle('disabled');
     closeMenuBtn.classList.toggle('disabled');
 }) */
-menuBtn.addEventListener('click', (e) => {toggleVisibility(e, closeMenuBtn, sideNavMenu)})
-closeMenuBtn.addEventListener('click', (e) => {toggleVisibility(e, menuBtn, sideNavMenu)})
+menuBtn.addEventListener('click', () => {toggleVisibility(sideNavMenu)})
+closeMenuBtn.addEventListener('click', () => {toggleVisibility(sideNavMenu)})
 
-function toggleVisibility(event, element2, element3){
+sidebarUl.addEventListener('click', ()=>{
+    toggleVisibility(sideNavMenu)
+})
+function toggleVisibility(element){
     /* event.currentTarget.classList.toggle('disabled');
     element2.classList.toggle('disabled'); */
-    element3.classList.toggle('sidebar-menu-active')
+    element.classList.toggle('sidebar-menu-active')
 }
