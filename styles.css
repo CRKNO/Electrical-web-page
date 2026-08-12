@@ -157,6 +157,7 @@ header{
     padding-inline:0.6rem;
   }
   .sidebar-menu ul li{
+    width: fit-content;
     height: fit-content;
   }
   .sidebar-menu ul li img{
@@ -388,7 +389,8 @@ footer > #footerContainer{
     max-width: 80rem;
     gap:3rem;
 }
-footer > #footerContainer > div{
+footer > #footerContainer > div,
+footer > #footerContainer > nav {
     display: flex;
     flex-direction: column;
 }
